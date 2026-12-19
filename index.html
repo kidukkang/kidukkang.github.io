@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiduk Kang</title>
+  <meta name="description" content="Kiduk Kang — Doctoral Researcher at DKFZ and UKHD focusing on AI for cancer phenotyping.">
+  <meta name="author" content="Kiduk Kang">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kiduk Kang">
+  <meta property="og:description" content="Doctoral Researcher at DKFZ and UKHD focusing on AI for cancer phenotyping.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kidukkang.github.io">
+  <meta property="og:image" content="https://kidukkang.github.io/assets/img/front_img.jpg">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23255E6B'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23F8F8F5'%3EK%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JEHH5CL1S7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JEHH5CL1S7');
+  </script>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar fade-in" style="--delay: 0ms">
+      <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main>
+      <!-- Atmospheric Hero -->
+      <section class="hero fade-in" style="--delay: 60ms" aria-label="Introduction">
+        <div class="banner" data-slideshow data-interval="6000" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Featured photos">
+          <div class="banner-slides">
+            <figure class="slide is-active">
+              <img src="assets/img/front_img.jpg" alt="Travel photograph 1" width="1800" height="1200" fetchpriority="high">
+            </figure>
+            <figure class="slide">
+              <img src="assets/img/_DSC7816.jpg" alt="Travel photograph 2" width="1800" height="1200" loading="lazy">
+            </figure>
+            <figure class="slide">
+              <img src="assets/img/_DSC7817.jpg" alt="Travel photograph 3" width="1800" height="1200" loading="lazy">
+            </figure>
+            <figure class="slide">
+              <img src="assets/img/_DSC8740.jpg" alt="Travel photograph 4" loading="lazy" style="object-position: center 72%;">
+            </figure>
+            <figure class="slide">
+              <img src="assets/img/_DSC9000.jpg" alt="Travel photograph 5" width="1800" height="1200" loading="lazy">
+            </figure>
+          </div>
+
+          <button class="slide-btn slide-prev" type="button" aria-label="Previous photo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6"></path>
+            </svg>
+          </button>
+          <button class="slide-btn slide-next" type="button" aria-label="Next photo">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6"></path>
+            </svg>
+          </button>
+
+          <div class="slide-dots" role="tablist" aria-label="Choose a photo"></div>
+        </div>
+
+        <div class="identity">
+          <img class="avatar" src="assets/img/profile.png" alt="Portrait of Kiduk Kang" width="112" height="112">
+          <div class="identity-text">
+            <h1>Kiduk Kang</h1>
+            <p class="subtitle">Doctoral Researcher</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bio -->
+      <section class="bio fade-in" style="--delay: 140ms" aria-label="About">
+        <p>
+          I’m a Doctoral Researcher at the German Cancer Research Center (DKFZ) and Heidelberg University Hospital (UKHD), focusing on AI for cancer phenotyping.
+        </p>
+        <p>
+          Previously, I worked as a Machine Learning Engineer at Hummingbird Diagnostics, researching ML methods for RNAseq data. Earlier, I studied economics and worked in finance before transitioning into data science, working on computer vision, NLP, and mechanistic interpretability across academia and industry.
+        </p>
+        <p>
+          Outside of work, I enjoy visual arts, cooking, and traveling.
+        </p>
+
+        <!-- Primary Links -->
+        <nav class="links" aria-label="Social links">
+          <a class="link-pill" href="https://de.linkedin.com/in/kidukkang" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect width="4" height="12" x="2" y="9"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+          <a class="link-pill" href="https://github.com/kidukkang" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+            <span>GitHub</span>
+          </a>
+        </nav>
+      </section>
+
+      <!-- Experience -->
+      <section class="section fade-in" style="--delay: 220ms" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <ul class="entries">
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">Doctoral Researcher</span>
+              <span class="entry-org">DKFZ &amp; UKHD</span>
+            </div>
+            <p class="entry-detail">AI for cancer phenotyping</p>
+          </li>
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">Machine Learning Engineer</span>
+              <span class="entry-org">Hummingbird Diagnostics</span>
+            </div>
+            <p class="entry-detail">Machine learning research for RNAseq data</p>
+          </li>
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">Research Assistant</span>
+              <span class="entry-org">University of Mannheim</span>
+            </div>
+            <p class="entry-detail">Computer vision and mechanistic interpretability</p>
+          </li>
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">Working Student, Data Science</span>
+              <span class="entry-org">SAP</span>
+            </div>
+            <p class="entry-detail">Computer vision prototyping and Fine tuning LLMs</p>
+          </li>
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">Finance Controller</span>
+              <span class="entry-org">Samsung Semiconductor Europe</span>
+            </div>
+            <p class="entry-detail">Financial controlling and analysis</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Education -->
+      <section class="section fade-in" style="--delay: 280ms" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ul class="entries">
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">M.Sc. in Data Science</span>
+              <span class="entry-org">University of Mannheim</span>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">M.Sc. in Economics</span>
+              <span class="entry-org">Heidelberg University</span>
+            </div>
+          </li>
+          <li class="entry">
+            <div class="entry-main">
+              <span class="entry-role">B.Sc. in Economics</span>
+              <span class="entry-org">Sogang University</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer fade-in" style="--delay: 340ms">
+      <p>&copy; <span id="year">2026</span> Kiduk Kang</p>
+      <a href="mailto:kidukkang@gmail.com" class="footer-email">kidukkang@gmail.com</a>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
